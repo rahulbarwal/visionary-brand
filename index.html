@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visionary | The Future of Storytelling</title>
+    <meta name="description" content="An interactive storyboard experience.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">VISIONARY</div>
+        <div class="nav-links">
+            <a href="#hero">Start</a>
+            <a href="#problem">The Gap</a>
+            <a href="#solution">The Fix</a>
+            <a href="#cta">Join</a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="scene hero-scene">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="reveal-text">Crafting</span>
+                    <span class="reveal-text">Digital</span>
+                    <span class="reveal-text highlight">Legends</span>
+                </h1>
+                <p class="hero-subtitle">Where your brand's story becomes an immersive reality.</p>
+                <div class="scroll-indicator">
+                    <span>Scroll to Explore</span>
+                    <div class="mouse">
+                        <div class="wheel"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-background">
+                <div class="orb orb-1"></div>
+                <div class="orb orb-2"></div>
+            </div>
+        </section>
+
+        <!-- Problem Section -->
+        <section id="problem" class="scene problem-scene">
+            <div class="container">
+                <div class="split-layout">
+                    <div class="text-block fade-in-up">
+                        <h2>The Noise is <span class="danger-text">Deafening</span></h2>
+                        <p>In a sea of infinite content, average is invisible. Your message is getting lost in the static of a million other voices screaming for attention.</p>
+                    </div>
+                    <div class="visual-block fade-in-up delay-200">
+                        <div class="static-noise"></div>
+                        <div class="glitch-box">
+                            <span>404</span>
+                            <span>ATTENTION NOT FOUND</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Solution Section -->
+        <section id="solution" class="scene solution-scene">
+            <div class="container">
+                <h2 class="section-title fade-in-up">The Clarity You Need</h2>
+                <div class="cards-container">
+                    <div class="card fade-in-up delay-100">
+                        <div class="card-icon">✨</div>
+                        <h3>Visual Impact</h3>
+                        <p>Stunning aesthetics that arrest the eye immediately.</p>
+                    </div>
+                    <div class="card fade-in-up delay-200">
+                        <div class="card-icon">🚀</div>
+                        <h3>Motion Design</h3>
+                        <p>Fluid animations that guide the user's journey.</p>
+                    </div>
+                    <div class="card fade-in-up delay-300">
+                        <div class="card-icon">💎</div>
+                        <h3>Premium Feel</h3>
+                        <p>Every pixel polished to perfection.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonial Section -->
+        <section id="testimonials" class="scene testimonial-scene">
+            <div class="marquee-container">
+                <div class="marquee-track">
+                    <div class="testimonial-card">"Absolutely mind-bending design."</div>
+                    <div class="testimonial-card">"Converted 300% better."</div>
+                    <div class="testimonial-card">"The future of web is here."</div>
+                    <div class="testimonial-card">"Simply stunning work."</div>
+                    <div class="testimonial-card">"A visual masterpiece."</div>
+                    <!-- Duplicate for infinite loop -->
+                    <div class="testimonial-card">"Absolutely mind-bending design."</div>
+                    <div class="testimonial-card">"Converted 300% better."</div>
+                    <div class="testimonial-card">"The future of web is here."</div>
+                    <div class="testimonial-card">"Simply stunning work."</div>
+                    <div class="testimonial-card">"A visual masterpiece."</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section id="cta" class="scene cta-scene">
+            <div class="cta-content fade-in-scale">
+                <h2>Ready to Break the Mold?</h2>
+                <p>Join the revolution of interactive storytelling.</p>
+                <button class="cta-button">Start Your Journey</button>
+            </div>
+            <div class="particles" id="particles"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
